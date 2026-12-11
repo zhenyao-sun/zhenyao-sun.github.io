@@ -495,6 +495,7 @@ header-includes:
 </header>
 
 ## Preprints
+1. [P.-S. Li and Z. Sun, *Pathwise nonuniqueness among nonnegative solutions to the density SPDE of super-Brownian motion.*](https://doi.org/10.48550/arXiv.2612.17220)
 1. [Z. Sun, *A marked scheme representation for Voronoi volumes in the Brownian map.*](https://arxiv.org/abs/2610.34255)
 1. [Z. Sun, *Critical limits of generating functions for face-constrained labelled planar maps.*](https://arxiv.org/abs/2610.25322)
 1. [L. W.-T. Fan, Z. Sun, and J. Yang, *Comparison principles for stochastic reaction-diffusion equations on metric measure spaces.*](Files/Papers/2026arXiv-comparison.pdf)
